@@ -3,7 +3,8 @@ TODO
 
 CIE
 
-- cambiare la propria password
+CAMBIO PASSWORD
+- utente deve poter cambiare la password
 
 - registrazione con nick temporanei con verifica successiva
 - registrazione più appariscente e primaria (via libri)
